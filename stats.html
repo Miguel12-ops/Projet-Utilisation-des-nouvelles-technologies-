@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Statistiques Pollution</title>
+    <link rel="stylesheet" href="stats.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+</head>
+
+<body>
+
+    <section class="hero">
+        <h1>📊 Statistiques de la qualité de l'air</h1>
+        <p>Visualisez la pollution dans vos villes préférées et comparez-les facilement.</p>
+    </section>
+
+    <section class="stats-container">
+
+        <!-- Input toujours visible -->
+        <div class="city-selection">
+            <input type="text" id="city-input" placeholder="Entrez une ville">
+            <button id="add-city-btn">+ Ajouter une ville</button>
+        </div>
+
+        <!-- Liste des cartes villes -->
+        <div id="cities-cards" class="cities-cards"></div>
+
+        <!-- Graphique comparatif -->
+        <div id="pollutants-chart">
+            <canvas id="chart"></canvas>
+        </div>
+
+    </section>
+
+    <!-- NAVBAR MOBILE -->
+    <nav class="bottom-nav">
+        <a href="index.html" class="tab">
+            <i class="fa-solid fa-house"></i>
+        </a>
+        <a href="apprendre.html" class="tab">
+            <i class="fa-solid fa-book"></i>
+        </a>
+        <a href="agir.html" class="tab">
+            <i class="fa-solid fa-handshake"></i>
+        </a>
+        <a href="alertes.html" class="tab">
+            <i class="fa-solid fa-triangle-exclamation"></i>
+        </a>
+        <a href="stats.html" class="tab active">
+            <i class="fa-solid fa-chart-line"></i>
+        </a>
+        <span class="tab-indicator"></span>
+    </nav>
+    <script src="stats.js"></script>
+</body>
+
+</html>

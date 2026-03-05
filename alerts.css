@@ -1,0 +1,124 @@
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #f9fbfa;
+    margin: 0;
+    padding: 0;
+}
+
+/* Hero */
+.hero {
+    text-align: center;
+    background: linear-gradient(135deg, #e6f7ec, #e0f7fa);
+    border-radius: 16px;
+    padding: 40px 20px;
+    margin: 20px auto;
+    max-width: 900px;
+}
+.hero h1 { color: #2e7d32; margin-bottom: 10px; }
+.hero p { color: #555; font-size: 1.1rem; }
+
+/* Container */
+.alert-container {
+    max-width: 500px;
+    margin: 20px auto;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+/* Cards */
+.alert-card, .pollutants, .recommendations {
+    background: #eef5f3;
+    border-radius: 16px;
+    padding: 20px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+    text-align: center;
+    opacity: 0;
+    transform: translateY(20px);
+    transition: opacity 0.6s ease, transform 0.6s ease, background 0.5s ease;
+}
+.alert-card.show, .pollutants.show, .recommendations.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Alert Level */
+.alert-level {
+    margin-top: 15px;
+    padding: 10px;
+    border-radius: 25px;
+    font-weight: bold;
+    color: white;
+    font-size: 1rem;
+    transition: all 0.4s ease;
+}
+.low { background: #2ecc71; }
+.medium { background: #f1c40f; }
+.high { background: #e67e22; }
+.critical { background: #e74c3c; animation: pulse 1s infinite alternate; }
+@keyframes pulse { from { transform: scale(1); } to { transform: scale(1.05); } }
+
+/* Pollutants grid */
+.pollutant-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+    margin-top: 10px;
+}
+.pollutant {
+    background: white;
+    padding: 10px;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+    display: flex;
+    justify-content: space-between;
+    font-weight: 500;
+}
+
+/* Recommendations */
+.recommendations {
+    font-weight: 500;
+    font-size: 0.95rem;
+    border-radius: 16px;
+    padding: 20px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.05);
+}
+
+/* Bottom navigation */
+.bottom-nav .tab i { color: #000; }
+.bottom-nav {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    background: rgba(255,255,255,0.9);
+    backdrop-filter: blur(10px);
+    display: flex;
+    justify-content: space-around;
+    padding: 12px 0;
+    box-shadow: 0 -2px 15px rgba(0,0,0,0.08);
+    z-index: 1000;
+}
+.bottom-nav .tab {
+    border: none;
+    background: none;
+    font-size: 20px;
+    cursor: pointer;
+    flex: 1;
+    text-align: center;
+    position: relative;
+}
+.tab-indicator {
+    position: absolute;
+    bottom: 0;
+    height: 4px;
+    width: 0;
+    background: linear-gradient(90deg, #2e7d32, #00bcd4);
+    border-radius: 4px;
+    transition: all 0.3s ease;
+}
+
+@media (max-width: 480px) {
+    .alert-card { padding: 20px; }
+    .city-info h3 { font-size: 1.3rem; }
+}

@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Apprendre la Pollution</title>
+
+    <link rel="stylesheet" href="apprendre.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <div class="container">
+
+        <!-- HERO -->
+        <section class="learn-hero">
+            <span class="badge">🌱 Éducation</span>
+            <h1>Comprendre la Pollution</h1>
+            <p>
+                La pollution transforme notre planète et menace les êtres vivants. Comprendre ses causes est la première
+                étape pour agir.
+            </p>
+        </section>
+
+        <!-- TYPES DE POLLUTION -->
+        <section class="learn-section alt-bg">
+            <h2>🌍 Les types de pollution</h2>
+            <div class="learn-grid">
+
+                <div class="learn-card show">
+                    <img src="/images/aerial-drone-view-chisinau-thermal-station-with-smoke-coming-out-tube-buildings-roads-fog-air-moldova (1).jpg"
+                        alt="Pollution de l'air">
+                    <i class="fa-solid fa-wind"></i>
+                    <h3>Pollution de l’air</h3>
+                    <p>Émissions industrielles, transports, gaz à effet de serre.</p>
+                    <a href="#modal-air" class="learn-btn">En savoir plus</a>
+                </div>
+
+                <div class="learn-card show">
+                    <img src="/images/pollution-concept-water-with-garbage (1).jpg" alt="Pollution de l'eau">
+                    <i class="fa-solid fa-water"></i>
+                    <h3>Pollution de l’eau</h3>
+                    <p>Déchets industriels, plastiques, eaux usées non traitées.</p>
+                    <a href="#modal-water" class="learn-btn">En savoir plus</a>
+                </div>
+
+                <div class="learn-card show">
+                    <img src="/images/researcher-protective-suit-collecting-plastic-garbage-into-black-waste-bag-outdoors-sunny-day (1).jpg"
+                        alt="Pollution des sols">
+                    <i class="fa-solid fa-trash"></i>
+                    <h3>Pollution des sols</h3>
+                    <p>Pesticides, déchets toxiques, décharges sauvages.</p>
+                    <a href="#modal-soil" class="learn-btn">En savoir plus</a>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- MODALS -->
+        <div id="modal-air" class="modal">
+            <div class="modal-content">
+                <span class="close">&times;</span>
+                <h3>Pollution de l’air</h3>
+                <p>La pollution de l’air provoque des maladies respiratoires et accélère le changement climatique...</p>
+            </div>
+        </div>
+
+        <div id="modal-water" class="modal">
+            <div class="modal-content">
+                <span class="close">&times;</span>
+                <h3>Pollution de l’eau</h3>
+                <p>
+                    Les océans et rivières sont remplis de plastiques et produits chimiques, mettant en danger poissons
+                    et humains...
+                </p>
+            </div>
+        </div>
+
+        <div id="modal-soil" class="modal">
+            <div class="modal-content">
+                <span class="close">&times;</span>
+                <h3>Pollution des sols</h3>
+                <p>
+                    Les pesticides et déchets toxiques contaminent la terre et affectent la biodiversité et
+                    l’agriculture.
+                </p>
+            </div>
+        </div>
+
+        <!-- IMPACTS -->
+        <section class="learn-section">
+            <h2>🐢 Impacts sur les êtres vivants</h2>
+            <div class="impact-grid">
+
+                <!-- Carte Animaux -->
+                <div class="impact-card show" onclick="openImpactModal('animals')">
+                    <img src="/images/curious-squirrel-that-peeks-out-from-moss (1).jpg" alt="Impact sur les animaux">
+                    <h3>Animaux</h3>
+                    <ul>
+                        <li>Ingestion de plastique</li>
+                        <li>Destruction des habitats</li>
+                        <li>Extinction d’espèces</li>
+                    </ul>
+                </div>
+
+                <!-- Carte Humains -->
+                <div class="impact-card show" onclick="openImpactModal('humans')">
+                    <img src="/images/daughter-holding-her-mothers-hand-hospital (1).jpg" alt="Impact sur les humains">
+                    <h3>Humains</h3>
+                    <ul>
+                        <li>Maladies respiratoires</li>
+                        <li>Problèmes cardiovasculaires</li>
+                        <li>Cancers liés à l’environnement</li>
+                    </ul>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Modal Slider pour les impacts -->
+        <div id="impact-modal" class="modal">
+            <div class="modal-content">
+                <span class="close" onclick="closeImpactModal()">&times;</span>
+                <div id="impact-slider">
+
+                    <!-- Slides Animaux -->
+                    <div class="slide" data-type="animals">
+                        <img src="images/sea-turtle-plastic-pollution.jpg" alt="Tortues">
+                        <h3>Tortues</h3>
+                        <p>
+                            Les tortues marines sont particulièrement touchées par la pollution plastique.
+                            Elles ingèrent des déchets flottants en les confondant avec leur nourriture naturelle,
+                            notamment les méduses. Les sacs plastiques, transparents et légers, ressemblent beaucoup à
+                            ces proies.
+
+                            Une fois avalé, le plastique peut provoquer des blocages intestinaux, des infections
+                            internes ou un faux sentiment de satiété. La tortue cesse alors de s’alimenter et peut
+                            mourir de malnutrition.
+
+                            En plus de l’ingestion, les tortues peuvent aussi s’emmêler dans des filets de pêche
+                            abandonnés ou des cordages en plastique, ce qui limite leurs mouvements et peut entraîner la
+                            noyade.
+
+                            Réduire notre consommation de plastique et mieux gérer nos déchets est essentiel pour
+                            protéger ces espèces déjà menacées.
+                        </p>
+                    </div>
+
+                    <div class="slide" data-type="animals">
+                        <img src="/images/1200x680_ours.jpg" alt="Ours polaires">
+                        <h3>Ours polaires</h3>
+                        <p>
+                            Les ours polaires vivent principalement dans les régions arctiques, où ils dépendent de la
+                            banquise pour chasser les phoques, leur principale source de nourriture.
+
+                            Avec le réchauffement climatique, la fonte des glaciers et de la banquise s’accélère. La
+                            surface de glace diminue chaque année, réduisant considérablement leur habitat naturel.
+
+                            Privés de plateformes de chasse, les ours polaires sont contraints de parcourir de très
+                            longues distances à la nage ou sur la terre ferme pour trouver de la nourriture. Cela
+                            entraîne une grande fatigue, une perte de poids importante et diminue leurs chances de
+                            survie, notamment pour les oursons.
+
+                            À long terme, la disparition progressive de la banquise menace directement l’existence même
+                            de cette espèce emblématique.
+
+                            Réduire les émissions de gaz à effet de serre est essentiel pour ralentir le
+                            réchauffement climatique et protéger les écosystèmes polaires.
+                        </p>
+                    </div>
+
+                    <div class="slide" data-type="animals">
+                        <img src="/images/egret-plastic-1071721698.jpg" alt="Oiseaux marins">
+                        <h3>Les oiseaux marins et les déchets plastiques</h3>
+                        <p>
+                            Les ours polaires vivent principalement dans les régions arctiques, où ils dépendent de la
+                            banquise pour chasser les phoques, leur principale source de nourriture.
+
+                            Avec le réchauffement climatique, la fonte des glaciers et de la banquise s’accélère. La
+                            surface de glace diminue chaque année, réduisant considérablement leur habitat naturel.
+
+                            Privés de plateformes de chasse, les ours polaires sont contraints de parcourir de très
+                            longues distances à la nage ou sur la terre ferme pour trouver de la nourriture. Cela
+                            entraîne une grande fatigue, une perte de poids importante et diminue leurs chances de
+                            survie, notamment pour les oursons.
+
+                            À long terme, la disparition progressive de la banquise menace directement l’existence même
+                            de cette espèce emblématique.
+
+                            Réduire les émissions de gaz à effet de serre est essentiel pour ralentir le
+                            réchauffement climatique et protéger les écosystèmes polaires.
+                        </p>
+                    </div>
+
+                    <div class="slide" data-type="animals">
+                        <img src="/images/Plus-de-plastique-que-de-poisson-dici-2050-Un.jpg" alt="poissons">
+                        <h3>Les poissons et les microplastiques</h3>
+                        <p>
+                            Les océans contiennent aujourd’hui des millions de particules de microplastiques. Ces
+                            fragments, souvent invisibles à l’œil nu, proviennent de la dégradation des déchets
+                            plastiques ou de produits du quotidien.
+
+                            Les poissons ingèrent ces particules en les confondant avec du plancton ou d’autres
+                            aliments. Les microplastiques peuvent contenir des substances toxiques qui s’accumulent dans
+                            leur organisme.
+
+                            Cette pollution ne touche pas seulement la faune marine : elle peut également entrer dans la
+                            chaîne alimentaire et concerner l’être humain.
+
+                            Limiter l’usage du plastique et privilégier des alternatives durables contribue à
+                            protéger la biodiversité marine.
+                        </p>
+                    </div>
+
+                    <!-- Slides Humains -->
+                    <div class="slide" data-type="humans">
+                        <img src="images/sick-woman-mask-having-difficulty-breathing-coronavirus-pandemic.jpg"
+                            alt="Maladies respiratoires">
+                        <h3>Maladies respiratoires</h3>
+                        <p>
+                            L’exposition prolongée à la pollution atmosphérique peut avoir des conséquences graves sur
+                            la santé. Les particules fines, les gaz toxiques et les fumées issues des transports ou des
+                            industries pénètrent dans les voies respiratoires et irritent les poumons.
+
+                            Cette exposition peut provoquer ou aggraver des maladies comme l’asthme, la bronchite
+                            chronique et d’autres troubles respiratoires. Les personnes les plus vulnérables sont les
+                            enfants, les personnes âgées et les individus souffrant déjà de problèmes de santé.
+
+                            À long terme, la pollution de l’air peut également augmenter les risques de maladies
+                            cardiovasculaires et affaiblir le système immunitaire.
+
+                            La qualité de l’air que nous respirons chaque jour a donc un impact direct sur notre
+                            bien-être et notre espérance de vie.
+
+                            Réduire les émissions polluantes, privilégier les transports doux et limiter l’usage des
+                            combustibles fossiles sont des actions essentielles pour protéger notre santé.
+                        </p>
+                    </div>
+
+                    <div class="slide" data-type="humans">
+                        <img src="/images/young-man-feeling-sick-holding-his-chest-pain-while-drinking-tea-living-room.jpg"
+                            alt="Problèmes cardiovasculaires">
+                        <h3>Problèmes cardiovasculaires</h3>
+                        <p>
+                            La pollution atmosphérique n’affecte pas uniquement les voies respiratoires. Les particules
+                            fines présentes dans l’air peuvent pénétrer profondément dans les poumons, puis passer dans
+                            la circulation sanguine.
+
+                            Une fois dans le sang, ces particules peuvent provoquer une inflammation des vaisseaux
+                            sanguins et perturber le fonctionnement du système cardiovasculaire. Une exposition
+                            prolongée augmente ainsi le risque d’hypertension, d’infarctus et d’autres maladies
+                            cardiaques.
+
+                            Les personnes âgées, les personnes atteintes de maladies chroniques et celles vivant dans
+                            des zones urbaines très polluées sont particulièrement exposées.
+
+                            À long terme, la pollution de l’air devient donc un facteur de risque majeur pour la santé
+                            du cœur.
+
+                            Améliorer la qualité de l’air, réduire les émissions de gaz polluants et favoriser des
+                            modes de transport plus écologiques contribue directement à protéger notre santé
+                            cardiovasculaire.
+                        </p>
+                    </div>
+
+                </div>
+
+                <button class="slider-btn prev" onclick="changeSlide(-1)">&#10094;</button>
+                <button class="slider-btn next" onclick="changeSlide(1)">&#10095;</button>
+
+            </div>
+        </div>
+
+        <!-- CAUSES -->
+        <section class="learn-section alt-bg">
+            <h2>🏭 Principales causes</h2>
+            <div class="info-grid">
+
+                <div class="info-card show">
+                    <img src="/images/agricultural-silos-building-exterior (1).jpg" alt="Industrie">
+                    <h3>Industrie</h3>
+                    <p>Usines et émissions polluantes.</p>
+                    <a href="#modal-industrie" class="learn-btn">En savoir plus</a>
+                </div>
+
+                <div class="info-card show">
+                    <img src="/images/traffic-congestion-air-pollution (1).jpg" alt="Transports">
+                    <h3>Transports</h3>
+                    <p>Véhicules, avions et navires qui polluent l’air.</p>
+                    <a href="#modal-transports" class="learn-btn">En savoir plus</a>
+                </div>
+
+                <div class="info-card show">
+                    <img src="/images/aerial-overhead-shot-combine-harvesters-farming-field-daytime (1).jpg"
+                        alt="Agriculture">
+                    <h3>Agriculture intensive</h3>
+                    <p>Pesticides, engrais chimiques et brûlage agricole.</p>
+                    <a href="#modal-agriculture" class="learn-btn">En savoir plus</a>
+                </div>
+
+                <div class="info-card show">
+                    <img src="/images/plastic-containers-cleaned-before-recycling (1).jpg"
+                        alt="Surconsommation plastique">
+                    <h3>Surconsommation plastique</h3>
+                    <p>Produits jetables et pollution des océans.</p>
+                    <a href="#modal-plastique" class="learn-btn">En savoir plus</a>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Modal pour l'Industrie -->
+        <div id="modal-industrie" class="modal">
+            <div class="modal-content">
+                <span class="close">&times;</span>
+                <h3>Industrie</h3>
+                <p>Les usines et émissions polluantes contribuent à la pollution de l’air, de l’eau et des sols...</p>
+            </div>
+        </div>
+
+        <!-- Modal pour les Transports -->
+        <div id="modal-transports" class="modal">
+            <div class="modal-content">
+                <span class="close">&times;</span>
+                <h3>Transports</h3>
+                <p>Les véhicules, avions et navires rejettent des gaz et particules nocives dans l’air...</p>
+            </div>
+        </div>
+
+        <!-- Modal pour l'Agriculture intensive -->
+        <div id="modal-agriculture" class="modal">
+            <div class="modal-content">
+                <span class="close">&times;</span>
+                <h3>Agriculture intensive</h3>
+                <p>L’usage de pesticides, d’engrais chimiques et le brûlage agricole impactent sols et eau...</p>
+            </div>
+        </div>
+
+        <!-- Modal pour la Surconsommation plastique -->
+        <div id="modal-plastique" class="modal">
+            <div class="modal-content">
+                <span class="close">&times;</span>
+                <h3>Surconsommation plastique</h3>
+                <p>Les produits jetables finissent dans les océans et perturbent la biodiversité marine...</p>
+            </div>
+        </div>
+
+        <!-- CTA -->
+        <section class="learn-cta">
+            <h2>Des solutions existent 🌱</h2>
+            <p>Découvrez comment agir concrètement pour réduire la pollution.</p>
+            <button>Passer à l’action</button>
+        </section>
+
+    </div>
+
+    <!-- NAVBAR MOBILE -->
+    <nav class="bottom-nav">
+        <a href="index.html" class="tab">
+            <i class="fa-solid fa-house"></i>
+        </a>
+        <a href="apprendre.html" class="tab active">
+            <i class="fa-solid fa-book"></i>
+        </a>
+        <a href="agir.html" class="tab">
+            <i class="fa-solid fa-triangle-exclamation"></i>
+        </a>
+        <a href="alertes.html" class="tab">
+            <i class="fa-solid fa-bell"></i>
+        </a>
+        <a href="stats.html" class="tab">
+            <i class="fa-solid fa-chart-line"></i>
+        </a>
+        <span class="tab-indicator"></span>
+    </nav>
+
+    <script src="apprendre.js"></script>
+</body>
+
+</html>

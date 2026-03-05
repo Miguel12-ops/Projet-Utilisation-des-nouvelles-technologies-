@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agir pour la planète</title>
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="agir.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css" />
+
+</head>
+
+<body>
+
+    <div class="container">
+
+        <section class="hero">
+            <h1>🌱 Agir au quotidien</h1>
+            <p>Participez à la protection de l’environnement en réalisant de petites actions chaque jour.</p>
+        </section>
+        <section class="weekly-progress">
+            <h2> Progression de la semaine</h2>
+            <div class="progress-line">
+                <div class="day" id="day-mon">Lun</div>
+                <div class="day" id="day-tue">Mar</div>
+                <div class="day" id="day-wed">Mer</div>
+                <div class="day" id="day-thu">Jeu</div>
+                <div class="day" id="day-fri">Ven</div>
+                <div class="day" id="day-sat">Sam</div>
+                <div class="day" id="day-sun">Dim</div>
+                <div class="progress-bar">
+                    <div class="progress-active"></div>
+                </div>
+            </div>
+        </section>
+        <!-- Défis quotidiens -->
+        <div id="challenges-list" class="challenges-grid"></div>
+
+        <!-- Signalement pollution -->
+        <section class="report-pollution">
+            <h2>Signaler une zone polluée</h2>
+            <p>Prenez une photo et partagez votre position pour alerter les autorités.</p>
+            <input type="file" accept="image/*" id="pollution-photo">
+            <button id="send-report">Envoyer le signalement</button>
+            <div id="report-feedback"></div>
+
+            <div id="thankyou-modal">
+                <div class="modal-content">
+                    <h3>Merci ! 🌱</h3>
+                    <p>Grâce à vous, cette zone est maintenant signalée. Chaque geste compte !</p>
+                    <button id="thankyou-close">Fermer</button>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- Carte interactive -->
+        <section class="map-section">
+            <h2>Carte des signalements</h2>
+            <div id="map"></div>
+        </section>
+
+        <!-- Suivi personnel -->
+        <section class="personal-stats">
+            <h2>Vos actions</h2>
+            <p>Points cumulés : <span id="user-points">0</span></p>
+            <div id="badges"></div>
+        </section>
+
+    </div>
+
+
+
+
+    <!-- CTA -->
+    <section class="learn-cta">
+        <h2>Votre Impact Compte</h2>
+        <p>Chaque action, même la plus petite, contribue à un avenir plus propre. Si chaque personne adoptait ne
+            serait-ce qu'une de ces actions, nous pourrions réduire les émissions mondiales de plus de 2 milliards de
+            tonnes de CO2 par an.</p>
+    </section>
+
+
+
+    <!-- NAVBAR MOBILE -->
+    <nav class="bottom-nav">
+        <a href="index.html" class="tab">
+            <i class="fa-solid fa-house"></i>
+        </a>
+        <a href="apprendre.html" class="tab">
+            <i class="fa-solid fa-book"></i>
+        </a>
+        <a href="agir.html" class="tab active">
+            <i class="fa-solid fa-handshake"></i>
+        </a>
+        <a href="alertes.html" class="tab">
+            <i class="fa-solid fa-triangle-exclamation"></i>
+        </a>
+        <a href="stats.html" class="tab">
+            <i class="fa-solid fa-chart-line"></i>
+        </a>
+        <span class="tab-indicator"></span>
+    </nav>
+
+    <!-- Scripts -->
+    <script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+    <script src="agir.js"></script>
+</body>
+
+</html>

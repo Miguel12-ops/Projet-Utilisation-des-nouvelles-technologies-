@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eco-Dems</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- HERO -->
+    <header class="hero">
+        <!-- Slider images -->
+        <div class="hero-slider">
+            <div class="slide"
+                style="background-image: url('/images/beautiful-scenery-river-surrounded-by-greenery-forest.jpg')">
+            </div>
+            <div class="slide"
+                style="background-image: url('/images/beautiful-tree-middle-field-covered-with-grass-with-tree-line-background.jpg')">
+            </div>
+            <div class="slide" style="background-image: url('/images/rain-water-green-leaf-macro.jpg')"></div>
+            <div class="slide"
+                style="background-image: url('/images/vertical-shot-river-surrounded-by-mountains-meadows-scotland.jpg')">
+            </div>
+        </div>
+
+        <!-- Ton overlay + texte -->
+        <div class="overlay">
+            <span class="badge animate"><i class="fa-solid fa-leaf"></i> Agissons ensemble</span>
+            <h1 class="animate">EcoDems : Comprendre, Agir, Protéger</h1>
+            <p class="hero-text">
+                Découvrez l’impact de la pollution sur notre planète
+                et adoptez des gestes concrets pour faire la différence.
+            </p>
+            <div class="alert" id="hero-facts">
+                ⚠️ <span id="fact-text"></span>
+            </div>
+        </div>
+    </header>
+
+    <!-- DASHBOARD HEADER -->
+    <section class="dashboard-header">
+        <div class="welcome animate">
+            <h1>Bonjour 🌍</h1>
+            <p>Voici l’état environnemental autour de vous</p>
+        </div>
+
+        <div class="air-card animate">
+            <div class="air-info">
+                <h2>Qualité de l’air</h2>
+                <p class="air-status moderate">Modérée</p>
+                <span>Paris • 18°C</span>
+            </div>
+            <div class="air-icon">
+                <i class="fa-solid fa-wind"></i>
+            </div>
+        </div>
+    </section>
+
+    <!-- ALERTES POLLUTION -->
+    <section class="alerts-section">
+        <div class="alert-card animate">
+            <i class="fa-solid fa-triangle-exclamation"></i>
+            <div>
+                <h3>Alerte Pollution</h3>
+                <p>Niveau de pollution légèrement élevé aujourd’hui.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONSEIL DU JOUR -->
+    <section class="tips-section">
+        <h2 class="animate">💡 Conseil du jour</h2>
+        <div class="tip-card animate">
+            <i class="fa-solid fa-leaf"></i>
+            <p>
+                Température douce : privilégiez la marche ou le vélo
+                pour réduire votre empreinte carbone.
+            </p>
+        </div>
+    </section>
+
+    <!-- ACCÈS RAPIDE AUX PAGES -->
+    <section class="global-summary">
+        <h2 class="animate">Résumé global 🌎</h2>
+
+        <div class="summary-grid">
+            <!-- Le saviez-vous ? -->
+            <div class="summary-card animate" id="random-fact">
+                <i class="fa-solid fa-lightbulb"></i>
+                <h3>Le saviez-vous ?</h3>
+                <div class="ticker-wrapper"></div>
+                <p id="summary-fact-text"></p>
+            </div>
+
+            <!-- Statistiques globales / pays -->
+            <div class="summary-card animate">
+                <i class="fa-solid fa-chart-line"></i>
+                <h3>Statistiques mondiales</h3>
+                <p>Émissions CO₂ globales : 36 milliards de tonnes</p>
+                <p>Pollution moyenne Europe : Modérée</p>
+                <p>Pollution moyenne Asie : Élevée</p>
+            </div>
+
+            <!-- Facteurs de pollution -->
+            <div class="summary-card animate">
+                <i class="fa-solid fa-industry"></i>
+                <h3>Facteurs principaux</h3>
+                <p>Transport : 25%</p>
+                <p>Industrie : 30%</p>
+                <p>Agriculture : 20%</p>
+            </div>
+
+            <!-- Alertes globales / top zones polluées -->
+            <div class="summary-card animate">
+                <i class="fa-solid fa-triangle-exclamation"></i>
+                <h3>Top zones polluées</h3>
+                <p>Beijing : 🔴 Élevée</p>
+                <p>New Delhi : 🔴 Élevée</p>
+                <p>Mumbai : 🟠 Modérée</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Chatbot -->
+    <!-- Chatbot container -->
+    <div id="chatbot-container">
+        <div id="chatbot-header">
+            Chatbot 🌱
+            <span id="chatbot-close">×</span>
+        </div>
+        <div id="chatbot-messages"></div>
+        <!-- Input intégré au panel -->
+        <div id="chatbot-input">
+            <input type="text" id="chatbot-text-floating" placeholder="Écrivez votre message..." />
+            <button id="chatbot-send-floating"><i class="fa-solid fa-arrow-up"></i></button>
+        </div>
+    </div>
+
+    <!-- Bouton flottant -->
+    <button id="chatbot-toggle">💬</button>
+
+    <!-- NAVBAR MOBILE -->
+    <nav class="bottom-nav">
+        <a href="index.html" class="tab active">
+            <i class="fa-solid fa-house"></i>
+        </a>
+        <a href="apprendre.html" class="tab">
+            <i class="fa-solid fa-book"></i>
+        </a>
+        <a href="agir.html" class="tab">
+            <i class="fa-solid fa-handshake"></i>
+        </a>
+        <a href="alertes.html" class="tab">
+            <i class="fa-solid fa-triangle-exclamation"></i>
+        </a>
+        <a href="stats.html" class="tab">
+            <i class="fa-solid fa-chart-line"></i>
+        </a>
+        <span class="tab-indicator"></span>
+    </nav>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

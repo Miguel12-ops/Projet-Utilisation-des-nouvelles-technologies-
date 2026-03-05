@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alertes Pollution</title>
+    <link rel="stylesheet" href="alerts.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+</head>
+
+<body>
+
+   <section class="hero">
+        <h1>🌍 Qualité de l'air autour de vous</h1>
+        <p>Suivez la pollution en temps réel et recevez des recommandations personnalisées.</p>
+    </section>
+
+    <section class="alert-container">
+
+        <div class="alert-card">
+            <h3 id="city">Ville...</h3>
+            <p id="temperature">Température : --°C</p>
+            <p id="weather">Conditions : --</p>
+            <div id="alert-level" class="alert-level">Niveau : --</div>
+        </div>
+
+        <div class="pollutants">
+            <h3>Principaux polluants</h3>
+            <div class="pollutant-grid">
+                <div class="pollutant">PM2.5 : <span id="pm25">--</span></div>
+                <div class="pollutant">PM10 : <span id="pm10">--</span></div>
+                <div class="pollutant">NO₂ : <span id="no2">--</span></div>
+                <div class="pollutant">O₃ : <span id="o3">--</span></div>
+                <div class="pollutant">SO₂ : <span id="so2">--</span></div>
+                <div class="pollutant">CO : <span id="co">--</span></div>
+            </div>
+        </div>
+
+        <div class="recommendations">
+            <h3>Recommandations</h3>
+            <p id="advice">Analyse en cours...</p>
+        </div>
+
+    </section>
+
+
+    <!-- NAVBAR MOBILE -->
+    <nav class="bottom-nav">
+        <a href="index.html" class="tab">
+            <i class="fa-solid fa-house"></i>
+        </a>
+        <a href="apprendre.html" class="tab">
+            <i class="fa-solid fa-book"></i>
+        </a>
+        <a href="agir.html" class="tab">
+            <i class="fa-solid fa-handshake"></i>
+        </a>
+        <a href="alertes.html" class="tab active">
+            <i class="fa-solid fa-triangle-exclamation"></i>
+        </a>
+        <a href="stats.html" class="tab">
+            <i class="fa-solid fa-chart-line"></i>
+        </a>
+        <span class="tab-indicator"></span>
+    </nav>
+
+    <script src="alerte.js"></script>
+</body>
+
+</html>

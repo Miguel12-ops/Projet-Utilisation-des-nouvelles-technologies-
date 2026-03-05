@@ -1,0 +1,210 @@
+/* ==================== GLOBAL ==================== */
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #f9fbfa;
+    margin: 0;
+    padding: 0;
+}
+
+.stats-container {
+    max-width: 900px;
+    margin: 20px auto;
+    padding: 0 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+/* ==================== HERO ==================== */
+.hero {
+    text-align: center;
+    background: linear-gradient(135deg, #e6f7ec, #e0f7fa);
+    border-radius: 16px;
+    padding: 40px 20px;
+}
+
+.hero h1 {
+    color: #2e7d32;
+    margin-bottom: 10px;
+}
+
+.hero p {
+    color: #555;
+    font-size: 1.1rem;
+}
+
+/* ==================== CITY SELECTION ==================== */
+.city-selection {
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.city-selection input {
+    padding: 10px 15px;
+    border-radius: 12px;
+    border: 2px solid #2e7d32;
+    min-width: 200px;
+}
+
+.city-selection button {
+    padding: 10px 20px;
+    border-radius: 20px;
+    border: none;
+    background: linear-gradient(90deg, #2e7d32, #00bcd4);
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.city-selection button:hover {
+    transform: scale(1.05);
+}
+
+/* ==================== ADD CITY BUTTON ==================== */
+#add-city-btn {
+    align-self: center;
+    padding: 10px 20px;
+    border-radius: 20px;
+    border: none;
+    background: linear-gradient(90deg, #2e7d32, #00bcd4);
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+#add-city-btn:hover {
+    transform: scale(1.05);
+}
+
+.recommendations {
+    margin-top: 15px;
+    background: linear-gradient(135deg, #e0f7fa, #ffffff);
+    padding: 12px;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+    font-weight: 500;
+}
+
+.recommendations h4 {
+    margin-bottom: 8px;
+    color: #00796b;
+}
+
+.recommendations .advice {
+    color: #555;
+    font-size: 0.95rem;
+}
+
+.remove-btn {
+    margin-top: 12px;
+    padding: 8px 16px;
+    border-radius: 12px;
+    border: none;
+    background: #e74c3c;
+    color: white;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.remove-btn:hover {
+    background: #c0392b;
+}
+
+/* ==================== STAT CARDS ==================== */
+.alert-card {
+    background: #eef5f3;
+    border-radius: 16px;
+    padding: 20px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+    text-align: center;
+}
+
+.alert-card h3 {
+    color: #2e7d32;
+    margin-bottom: 10px;
+}
+
+.alert-card p {
+    margin-bottom: 15px;
+    font-weight: 500;
+}
+
+.pollutant-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(100px, 1fr));
+    gap: 10px;
+}
+
+.pollutant {
+    background: white;
+    padding: 10px;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+    display: flex;
+    justify-content: space-between;
+    font-weight: 500;
+}
+
+/* ==================== CHART ==================== */
+#pollutants-chart {
+    margin-top: 30px;
+    background: #eef5f3;
+    padding: 20px;
+    border-radius: 16px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+}
+
+/* ================= NAVBAR ================= */
+
+.bottom-nav .tab i {
+    color: #000;
+}
+
+/* --- NAVBAR MOBILE --- */
+.bottom-nav {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    background: rgba(255, 255, 255, 0.9);
+    backdrop-filter: blur(10px);
+    display: flex;
+    justify-content: space-around;
+    padding: 12px 0;
+    box-shadow: 0 -2px 15px rgba(0, 0, 0, 0.08);
+    z-index: 1000;
+}
+
+.bottom-nav .tab {
+    border: none;
+    background: none;
+    font-size: 20px;
+    cursor: pointer;
+    flex: 1;
+    text-align: center;
+    position: relative;
+}
+
+.tab-indicator {
+    position: absolute;
+    bottom: 0;
+    height: 4px;
+    width: 0;
+    background: linear-gradient(90deg, #2e7d32, #00bcd4);
+    border-radius: 4px;
+    transition: all 0.3s ease;
+}
+
+/* ==================== RESPONSIVE ==================== */
+@media (max-width: 600px) {
+    .city-selection input {
+        min-width: 150px;
+    }
+    .pollutant-grid {
+        grid-template-columns: 1fr;
+    }
+}
